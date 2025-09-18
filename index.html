@@ -242,7 +242,7 @@
       box-shadow: 0 4px 12px rgba(0,0,0,0.2);
       cursor: pointer;
       transition: all 0.3s ease;
-      margin-top: 1rem;
+      margin: 0;
       border: none;
       text-decoration: none;
     }
@@ -269,18 +269,31 @@
 
     /* Responsive design and zoom support */
     @media (max-width: 480px) {
+      body {
+        padding: 0.5rem;
+      }
+      
       .card {
-        max-width: 100%;
-        margin: 0 1rem;
+        max-width: none;
+        width: calc(100% - 1rem);
+        margin: 0;
         padding: 1rem;
         height: auto;
         min-height: 400px;
       }
       
+      .content {
+        padding: 1rem 1rem 0.8rem 1rem;
+        margin: -1rem -1rem 0.5rem -1rem;
+        padding-top: 1.5rem;
+      }
+      
       .speakers {
-        flex-direction: column;
+        flex-direction: row;
         gap: 1rem;
         padding: 0;
+        margin-bottom: 1.5rem;
+        margin-top: 0.5rem;
       }
       
       .avatar {
@@ -363,7 +376,7 @@
     </article>
 
     <!-- Botón de compartir fuera de la card -->
-    <div style="display: flex; justify-content: center; width: 100%;">
+    <div style="display: flex; justify-content: center; align-items: center; width: 100%; margin-top: 2rem;">
       <button class="share-icon" id="shareBtn" 
               type="button" 
               aria-label="Compartir información de la charla en LinkedIn"
