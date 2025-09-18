@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +8,13 @@
   <title>Accesibilidad en Dos Tiempos: UX y Front - Google DevFest Alicante</title>
 
   <!-- Meta descripción general -->
-  <meta name="description" content="📌 Ponentes: Isaac Julián Pavón Ruiz (Altaskur) y Carolina Ruzafa Peña · Una charla dual que combina la visión profesional de la accesibilidad desde el diseño UX y su aplicación práctica en el desarrollo front-end.">
+  <meta name="description"
+    content="📌 Ponentes: Isaac Julián Pavón Ruiz (Altaskur) y Carolina Ruzafa Peña · Una charla dual que combina la visión profesional de la accesibilidad desde el diseño UX y su aplicación práctica en el desarrollo front-end.">
 
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:title" content="Accesibilidad en Dos Tiempos: UX y Front">
-  <meta property="og:description" content="📌 Ponentes: Isaac Julián Pavón Ruiz (Altaskur) y Carolina Ruzafa Peña · Una charla dual que combina la visión profesional de la accesibilidad desde el diseño UX y su aplicación práctica en el desarrollo front-end.">
+  <meta property="og:description"
+    content="📌 Ponentes: Isaac Julián Pavón Ruiz (Altaskur) y Carolina Ruzafa Peña · Una charla dual que combina la visión profesional de la accesibilidad desde el diseño UX y su aplicación práctica en el desarrollo front-end.">
   <meta property="og:image" content="card.png">
   <meta property="og:url" content="https://tuweb.com/charla-accesibilidad">
   <meta property="og:type" content="event">
@@ -21,7 +24,8 @@
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Accesibilidad en Dos Tiempos: UX y Front">
-  <meta name="twitter:description" content="📌 Ponentes: Isaac Julián Pavón Ruiz (Altaskur) y Carolina Ruzafa Peña · Una charla dual que combina la visión profesional de la accesibilidad desde el diseño UX y su aplicación práctica en el desarrollo front-end.">
+  <meta name="twitter:description"
+    content="📌 Ponentes: Isaac Julián Pavón Ruiz (Altaskur) y Carolina Ruzafa Peña · Una charla dual que combina la visión profesional de la accesibilidad desde el diseño UX y su aplicación práctica en el desarrollo front-end.">
   <meta name="twitter:image" content="card.png">
   <meta name="twitter:creator" content="@Altaskur">
   <meta name="twitter:site" content="@Altaskur">
@@ -102,7 +106,7 @@
     .card {
       background: #1a1a2e;
       border-radius: 1.5rem;
-      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
       max-width: 320px;
       width: 100%;
       height: 450px;
@@ -160,7 +164,7 @@
     }
 
     .avatar img {
-      width:100%;
+      width: 100%;
     }
 
     .speaker-name {
@@ -239,7 +243,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
       cursor: pointer;
       transition: all 0.3s ease;
       margin: 0;
@@ -250,7 +254,7 @@
     .share-icon:hover,
     .share-icon:focus {
       transform: scale(1.1);
-      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
       outline: 3px solid #c8f7c5;
       outline-offset: 2px;
     }
@@ -272,22 +276,22 @@
       body {
         padding: 0.5rem;
       }
-      
+
       .card {
         max-width: none;
-        width: calc(100% - 1rem);
+        width: 18rem;
         margin: 0;
         padding: 1rem;
         height: auto;
         min-height: 400px;
       }
-      
+
       .content {
         padding: 1rem 1rem 0.8rem 1rem;
         margin: -1rem -1rem 0.5rem -1rem;
         padding-top: 1.5rem;
       }
-      
+
       .speakers {
         flex-direction: row;
         gap: 1rem;
@@ -295,16 +299,16 @@
         margin-bottom: 1.5rem;
         margin-top: 0.5rem;
       }
-      
+
       .avatar {
         width: 60px;
         height: 60px;
       }
-      
+
       .title {
         font-size: 1.2rem;
       }
-      
+
       .event-info {
         font-size: 1.2rem;
       }
@@ -314,7 +318,7 @@
       .share-icon {
         transition: none;
       }
-      
+
       .share-icon:hover,
       .share-icon:focus {
         transform: none;
@@ -326,20 +330,21 @@
       .card {
         border: 3px solid;
       }
-      
+
       .avatar {
         border: 2px solid;
       }
     }
   </style>
 </head>
+
 <body>
   <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
-  
+
   <main id="main-content">
     <article class="card" aria-labelledby="talk-title">
       <canvas id="hiddenCanvas" width="1200" height="630" aria-hidden="true" tabindex="-1"></canvas>
-      
+
       <!-- Contenido principal -->
       <section class="content" aria-labelledby="talk-title">
         <!-- Avatares y ponentes -->
@@ -377,12 +382,12 @@
 
     <!-- Botón de compartir fuera de la card -->
     <div style="display: flex; justify-content: center; align-items: center; width: 100%; margin-top: 2rem;">
-      <button class="share-icon" id="shareBtn" 
-              type="button" 
-              aria-label="Compartir información de la charla en LinkedIn"
-              title="Compartir en LinkedIn">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z" />
+      <button class="share-icon" id="shareBtn" type="button" aria-label="Compartir información de la charla en LinkedIn"
+        title="Compartir en LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+          aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z" />
         </svg>
       </button>
     </div>
@@ -390,74 +395,74 @@
 
   <script>
     // Generar imagen automáticamente al cargar la página
-    document.addEventListener('DOMContentLoaded', function() {
+    document.addEventListener('DOMContentLoaded', function () {
       generateCardImage();
     });
 
     function generateCardImage() {
       const canvas = document.getElementById('hiddenCanvas');
       const ctx = canvas.getContext('2d');
-      
+
       // Configurar el canvas para Open Graph (1200x630)
       canvas.width = 1200;
       canvas.height = 630;
-      
+
       // Fondo degradado
       const gradient = ctx.createLinearGradient(0, 0, 1200, 630);
       gradient.addColorStop(0, '#667eea');
       gradient.addColorStop(1, '#764ba2');
       ctx.fillStyle = gradient;
       ctx.fillRect(0, 0, 1200, 630);
-      
+
       // Card central con fondo blanco
       const cardX = 150;
       const cardY = 60;
       const cardWidth = 900;
       const cardHeight = 510;
-      
+
       ctx.fillStyle = '#ffffff';
       ctx.shadowColor = 'rgba(0,0,0,0.2)';
       ctx.shadowBlur = 20;
       ctx.shadowOffsetY = 10;
       roundRect(ctx, cardX, cardY, cardWidth, cardHeight, 20);
       ctx.fill();
-      
+
       // Resetear sombra
       ctx.shadowColor = 'transparent';
       ctx.shadowBlur = 0;
       ctx.shadowOffsetY = 0;
-      
+
       // Cargar y dibujar las imágenes de los avatares
       const isaac = new Image();
       const carolina = new Image();
       let imagesLoaded = 0;
-      
+
       const drawContent = () => {
         // Avatares circulares
         const avatar1X = 350;
         const avatar2X = 650;
         const avatarY = 170;
         const avatarRadius = 35;
-        
+
         // Función auxiliar para dibujar imagen circular
         const drawCircularImage = (img, x, y, radius) => {
           ctx.save();
           ctx.beginPath();
           ctx.arc(x, y, radius, 0, 2 * Math.PI);
           ctx.clip();
-          
+
           // Calcular escala para llenar el círculo completamente
           const scale = Math.max((radius * 2) / img.width, (radius * 2) / img.height);
           const scaledWidth = img.width * scale;
           const scaledHeight = img.height * scale;
-          
+
           // Centrar la imagen
           const offsetX = x - scaledWidth / 2;
           const offsetY = y - scaledHeight / 2;
-          
+
           ctx.drawImage(img, offsetX, offsetY, scaledWidth, scaledHeight);
           ctx.restore();
-          
+
           // Dibujar borde
           ctx.strokeStyle = '#1a1a2e';
           ctx.lineWidth = 3;
@@ -465,37 +470,37 @@
           ctx.arc(x, y, radius, 0, 2 * Math.PI);
           ctx.stroke();
         };
-        
+
         // Dibujar avatares
         drawCircularImage(isaac, avatar1X, avatarY, avatarRadius);
         drawCircularImage(carolina, avatar2X, avatarY, avatarRadius);
-        
+
         // Nombres
         ctx.fillStyle = '#1f2937';
         ctx.font = 'bold 20px system-ui, sans-serif';
         ctx.textAlign = 'center';
         ctx.fillText('Altaskur', avatar1X, avatarY + 60);
         ctx.fillText('Carolina', avatar2X, avatarY + 60);
-        
+
         // Títulos profesionales
         ctx.fillStyle = '#6b7280';
         ctx.font = '16px system-ui, sans-serif';
         ctx.fillText('Frontend Dev', avatar1X, avatarY + 80);
         ctx.fillText('Diseñadora UX/UI', avatar2X, avatarY + 80);
-        
+
         // Label "Ponencia"
         ctx.fillStyle = '#6b7280';
         ctx.font = '16px system-ui, sans-serif';
         ctx.textAlign = 'left';
         ctx.fillText('PONENCIA', 200, 320);
-        
+
         // Título principal
         ctx.fillStyle = '#1f2937';
         ctx.font = 'bold 32px system-ui, sans-serif';
         ctx.textAlign = 'left';
         wrapText(ctx, 'Accesibilidad en Dos Tiempos:', 200, 355, 700, 40);
         wrapText(ctx, 'UX y Front', 200, 395, 700, 40);
-        
+
         // Footer con degradado
         const footerGradient = ctx.createLinearGradient(200, 450, 800, 490);
         footerGradient.addColorStop(0, '#667eea');
@@ -503,34 +508,34 @@
         ctx.fillStyle = footerGradient;
         roundRect(ctx, 200, 450, 600, 50, 10);
         ctx.fill();
-        
+
         // Texto del footer
         ctx.fillStyle = '#ffffff';
         ctx.font = 'bold 20px system-ui, sans-serif';
         ctx.textAlign = 'center';
         ctx.fillText('Google DevFest Alicante', 500, 480);
-        
+
         // Convertir canvas a imagen y actualizar meta tags
         const imageDataURL = canvas.toDataURL('image/png', 0.9);
-        
+
         // Actualizar meta tags dinámicamente
         updateMetaTags(imageDataURL);
       };
-      
+
       isaac.onload = () => {
         imagesLoaded++;
         if (imagesLoaded === 2) drawContent();
       };
-      
+
       carolina.onload = () => {
         imagesLoaded++;
         if (imagesLoaded === 2) drawContent();
       };
-      
+
       isaac.src = 'isaac.png';
       carolina.src = 'carolina.png';
     }
-    
+
     function roundRect(ctx, x, y, width, height, radius) {
       ctx.beginPath();
       ctx.moveTo(x + radius, y);
@@ -544,16 +549,16 @@
       ctx.quadraticCurveTo(x, y, x + radius, y);
       ctx.closePath();
     }
-    
+
     function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
       const words = text.split(' ');
       let line = '';
-      
-      for(let n = 0; n < words.length; n++) {
+
+      for (let n = 0; n < words.length; n++) {
         const testLine = line + words[n] + ' ';
         const metrics = ctx.measureText(testLine);
         const testWidth = metrics.width;
-        
+
         if (testWidth > maxWidth && n > 0) {
           ctx.fillText(line, x, y);
           line = words[n] + ' ';
@@ -564,20 +569,20 @@
       }
       ctx.fillText(line, x, y);
     }
-    
+
     function updateMetaTags(imageDataURL) {
       // Actualizar Open Graph image
       const ogImage = document.querySelector('meta[property="og:image"]');
       if (ogImage) {
         ogImage.content = imageDataURL;
       }
-      
+
       // Actualizar Twitter image
       const twitterImage = document.querySelector('meta[name="twitter:image"]');
       if (twitterImage) {
         twitterImage.content = imageDataURL;
       }
-      
+
       // Actualizar JSON-LD
       const jsonLd = document.querySelector('script[type="application/ld+json"]');
       if (jsonLd) {
@@ -595,4 +600,5 @@
     });
   </script>
 </body>
+
 </html>
